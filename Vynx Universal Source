@@ -2088,6 +2088,9 @@ local script = G2L["2d"];
 			originalTransparency[obj] = obj.Transparency
 		end
 	
+		-- NEW: keep fully transparent parts untouched
+		if originalTransparency[obj] == 1 then return end
+	
 		if xray then
 			obj.Transparency = 0.5
 			obj.CastShadow = false
