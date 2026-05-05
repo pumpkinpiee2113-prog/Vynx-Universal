@@ -1419,7 +1419,7 @@ local script = G2L["11"];
 	end
 	
 	------------------------------------------------
-	-- CREATE BEAM
+	-- CREATE BEAM (ENHANCED VISIBILITY)
 	------------------------------------------------
 	local function createBeam(a, b, color)
 		local att0 = Instance.new("Attachment")
@@ -1431,12 +1431,23 @@ local script = G2L["11"];
 		local beam = Instance.new("Beam")
 		beam.Attachment0 = att0
 		beam.Attachment1 = att1
+	
 		beam.Width0 = 0.15
 		beam.Width1 = 0.15
 		beam.FaceCamera = true
-		beam.LightEmission = 1
-		beam.Transparency = NumberSequence.new(0.3)
+	
+		-- "always visible" styling tweaks
+		beam.LightInfluence = 0
+		beam.Brightness = 3
+		beam.TextureSpeed = 0
+		beam.Segments = 1
+	
+		beam.Transparency = NumberSequence.new(0.25)
 		beam.Color = ColorSequence.new(color)
+	
+		-- slight visual priority push (not true depth override)
+		beam.ZOffset = 2
+	
 		beam.Parent = a
 	
 		table.insert(beams, beam)
