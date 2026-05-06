@@ -7,7 +7,7 @@
  Y888P  ~Y8888P' Y888888P      888888D      Y88888P ~Y8888P' YP   YP  CONVERTER 
 ]=]
 
--- Instances: 86 | Scripts: 24 | Modules: 0 | Tags: 0
+-- Instances: 87 | Scripts: 25 | Modules: 0 | Tags: 0
 local G2L = {};
 
 -- StarterGui.VynxClient
@@ -1080,6 +1080,11 @@ G2L["55"]["BackgroundTransparency"] = 1;
 -- StarterGui.VynxClient.Vynx Universal Client.UISizeConstraint
 G2L["56"] = Instance.new("UISizeConstraint", G2L["2"]);
 G2L["56"]["MaxSize"] = Vector2.new(500, 500);
+
+
+-- StarterGui.VynxClient.Initialization Script
+G2L["57"] = Instance.new("LocalScript", G2L["1"]);
+G2L["57"]["Name"] = [[Initialization Script]];
 
 
 -- StarterGui.VynxClient.Vynx Universal Client.upperbar.Close.close
@@ -2575,5 +2580,101 @@ local script = G2L["52"];
 	end)
 end;
 task.spawn(C_52);
+-- StarterGui.VynxClient.Initialization Script
+local function C_57()
+local script = G2L["57"];
+	local Players = game:GetService("Players")
+	local StarterGui = game:GetService("StarterGui")
+	
+	local player = Players.LocalPlayer
+	local root = script.Parent
+	
+	local function notify(title, text)
+		pcall(function()
+			StarterGui:SetCore("SendNotification", {
+				Title = title,
+				Text = text,
+				Button1 = "Okay",
+				Duration = 5
+			})
+		end)
+	end
+	
+	local function kick()
+		player:Kick("Please wait for the client to fully load and initialize before you go on a joyride.")
+	end
+	
+	notify(
+		"Vynx Universal Client",
+		"Loading Client... (DO NOT USE CLIENT BEFORE LOADING IS COMPLETE)"
+	)
+	
+	------------------------------------------------
+	-- HOOK INTERACTIONS
+	------------------------------------------------
+	local function hook(inst)
+		pcall(function()
+	
+			-- Tools (click / use)
+			if inst:IsA("Tool") then
+				inst.Activated:Connect(kick)
+				inst.Equipped:Connect(kick)
+			end
+	
+			-- Clicks
+			if inst:IsA("ClickDetector") then
+				inst.MouseClick:Connect(kick)
+			end
+	
+			-- Proximity prompts
+			if inst:IsA("ProximityPrompt") then
+				inst.Triggered:Connect(kick)
+			end
+	
+			-- GUI buttons
+			if inst:IsA("GuiButton") then
+				inst.MouseButton1Click:Connect(kick)
+			end
+	
+			-- Touch interaction
+			if inst:IsA("BasePart") then
+				inst.Touched:Connect(function(hit)
+					local char = player.Character
+					if char and hit and hit:IsDescendantOf(char) then
+						kick()
+					end
+				end)
+			end
+	
+			-- RemoteEvents (client receives anything under hierarchy)
+			if inst:IsA("RemoteEvent") then
+				inst.OnClientEvent:Connect(function()
+					kick()
+				end)
+			end
+	
+		end)
+	end
+	
+	------------------------------------------------
+	-- INITIAL HOOK
+	------------------------------------------------
+	for _, obj in ipairs(root:GetDescendants()) do
+		hook(obj)
+	end
+	
+	root.DescendantAdded:Connect(hook)
+	
+	------------------------------------------------
+	-- FINISH LOADING
+	------------------------------------------------
+	task.wait(6)
+	
+	notify(
+		"Vynx Universal Client",
+		"Client Loaded Successfully, You may now use the client without worry"
+	)
+end;
+task.spawn(C_57);
 
 return G2L["1"], require;
