@@ -10,58 +10,45 @@
 -- Instances: 87 | Scripts: 25 | Modules: 0 | Tags: 0
 local G2L = {};
 
--- StarterGui.VynxClient
+-- StarterPack.VynxClient
 G2L["1"] = Instance.new("ScreenGui", game:GetService("Players").LocalPlayer:WaitForChild("PlayerGui"));
 G2L["1"]["Name"] = [[VynxClient]];
 G2L["1"]["ZIndexBehavior"] = Enum.ZIndexBehavior.Sibling;
 G2L["1"]["ResetOnSpawn"] = false;
 
 
--- StarterGui.VynxClient.Vynx Universal Client
-G2L["2"] = Instance.new("Frame", G2L["1"]);
-G2L["2"]["BorderSizePixel"] = 0;
-G2L["2"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
-G2L["2"]["Size"] = UDim2.new(0, 712, 0, 500);
-G2L["2"]["Position"] = UDim2.new(0.01001, 0, 0, 0);
-G2L["2"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2"]["Name"] = [[Vynx Universal Client]];
+-- StarterPack.VynxClient.Initialization Script
+G2L["2"] = Instance.new("LocalScript", G2L["1"]);
+G2L["2"]["Name"] = [[Initialization Script]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.UIDragDetector
-G2L["3"] = Instance.new("UIDragDetector", G2L["2"]);
-G2L["3"]["DragUDim2"] = UDim2.new(0, 223, 0, 151);
+-- StarterPack.VynxClient.Vynx Universal Client
+G2L["3"] = Instance.new("Frame", G2L["1"]);
+G2L["3"]["BorderSizePixel"] = 0;
+G2L["3"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+G2L["3"]["Size"] = UDim2.new(0, 712, 0, 500);
+G2L["3"]["Position"] = UDim2.new(0.01001, 0, 0, 0);
+G2L["3"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3"]["Name"] = [[Vynx Universal Client]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar
-G2L["4"] = Instance.new("Frame", G2L["2"]);
-G2L["4"]["ZIndex"] = 25;
-G2L["4"]["BorderSizePixel"] = 0;
-G2L["4"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
-G2L["4"]["Size"] = UDim2.new(0, 500, 0, 29);
-G2L["4"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4"]["Name"] = [[upperbar]];
+-- StarterPack.VynxClient.Vynx Universal Client.UIDragDetector
+G2L["4"] = Instance.new("UIDragDetector", G2L["3"]);
+G2L["4"]["DragUDim2"] = UDim2.new(0, 223, 0, 151);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.title
-G2L["5"] = Instance.new("TextLabel", G2L["4"]);
-G2L["5"]["TextWrapped"] = true;
-G2L["5"]["TextStrokeTransparency"] = 0;
-G2L["5"]["ZIndex"] = 26;
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar
+G2L["5"] = Instance.new("Frame", G2L["3"]);
+G2L["5"]["ZIndex"] = 25;
 G2L["5"]["BorderSizePixel"] = 0;
-G2L["5"]["TextSize"] = 17;
-G2L["5"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["5"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["5"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["5"]["BackgroundTransparency"] = 1;
-G2L["5"]["Size"] = UDim2.new(0, 200, 0, 11);
+G2L["5"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
+G2L["5"]["Size"] = UDim2.new(0, 500, 0, 29);
 G2L["5"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["5"]["Text"] = [[Vynx Universal]];
-G2L["5"]["Name"] = [[title]];
-G2L["5"]["Position"] = UDim2.new(0, 0, 0.28986, 0);
+G2L["5"]["Name"] = [[upperbar]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.version
-G2L["6"] = Instance.new("TextLabel", G2L["4"]);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.title
+G2L["6"] = Instance.new("TextLabel", G2L["5"]);
 G2L["6"]["TextWrapped"] = true;
 G2L["6"]["TextStrokeTransparency"] = 0;
 G2L["6"]["ZIndex"] = 26;
@@ -71,443 +58,441 @@ G2L["6"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["6"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["6"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["6"]["BackgroundTransparency"] = 1;
-G2L["6"]["Size"] = UDim2.new(0, 134, 0, 11);
+G2L["6"]["Size"] = UDim2.new(0, 200, 0, 11);
 G2L["6"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["6"]["Text"] = [[v.022]];
-G2L["6"]["Name"] = [[version]];
-G2L["6"]["Position"] = UDim2.new(0.352, 0, 0.28986, 0);
+G2L["6"]["Text"] = [[Vynx Universal]];
+G2L["6"]["Name"] = [[title]];
+G2L["6"]["Position"] = UDim2.new(0, 0, 0.28986, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Close
-G2L["7"] = Instance.new("TextButton", G2L["4"]);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.version
+G2L["7"] = Instance.new("TextLabel", G2L["5"]);
 G2L["7"]["TextWrapped"] = true;
 G2L["7"]["TextStrokeTransparency"] = 0;
-G2L["7"]["BorderSizePixel"] = 0;
-G2L["7"]["TextSize"] = 14;
-G2L["7"]["TextScaled"] = true;
-G2L["7"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
-G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
 G2L["7"]["ZIndex"] = 26;
+G2L["7"]["BorderSizePixel"] = 0;
+G2L["7"]["TextSize"] = 17;
+G2L["7"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["7"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["7"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["7"]["BackgroundTransparency"] = 1;
-G2L["7"]["Size"] = UDim2.new(0, 25, 0, 25);
+G2L["7"]["Size"] = UDim2.new(0, 134, 0, 11);
 G2L["7"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["7"]["Text"] = [[X]];
-G2L["7"]["Name"] = [[Close]];
-G2L["7"]["Position"] = UDim2.new(0.924, 0, 0.03448, 0);
+G2L["7"]["Text"] = [[v.022]];
+G2L["7"]["Name"] = [[version]];
+G2L["7"]["Position"] = UDim2.new(0.352, 0, 0.28986, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Close.close
-G2L["8"] = Instance.new("LocalScript", G2L["7"]);
-G2L["8"]["Name"] = [[close]];
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Close
+G2L["8"] = Instance.new("TextButton", G2L["5"]);
+G2L["8"]["TextWrapped"] = true;
+G2L["8"]["TextStrokeTransparency"] = 0;
+G2L["8"]["BorderSizePixel"] = 0;
+G2L["8"]["TextSize"] = 14;
+G2L["8"]["TextScaled"] = true;
+G2L["8"]["TextColor3"] = Color3.fromRGB(255, 0, 0);
+G2L["8"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["8"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["8"]["ZIndex"] = 26;
+G2L["8"]["BackgroundTransparency"] = 1;
+G2L["8"]["Size"] = UDim2.new(0, 25, 0, 25);
+G2L["8"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["8"]["Text"] = [[X]];
+G2L["8"]["Name"] = [[Close]];
+G2L["8"]["Position"] = UDim2.new(0.924, 0, 0.03448, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Minimize
-G2L["9"] = Instance.new("TextButton", G2L["4"]);
-G2L["9"]["TextWrapped"] = true;
-G2L["9"]["TextStrokeTransparency"] = 0;
-G2L["9"]["BorderSizePixel"] = 0;
-G2L["9"]["TextSize"] = 14;
-G2L["9"]["TextScaled"] = true;
-G2L["9"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["9"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["9"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
-G2L["9"]["ZIndex"] = 26;
-G2L["9"]["BackgroundTransparency"] = 1;
-G2L["9"]["Size"] = UDim2.new(0, 25, 0, 25);
-G2L["9"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["9"]["Text"] = [[-]];
-G2L["9"]["Name"] = [[Minimize]];
-G2L["9"]["Position"] = UDim2.new(0.842, 0, 0.03448, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Close.close
+G2L["9"] = Instance.new("LocalScript", G2L["8"]);
+G2L["9"]["Name"] = [[close]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Minimize.min
-G2L["a"] = Instance.new("LocalScript", G2L["9"]);
-G2L["a"]["Name"] = [[min]];
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Minimize
+G2L["a"] = Instance.new("TextButton", G2L["5"]);
+G2L["a"]["TextWrapped"] = true;
+G2L["a"]["TextStrokeTransparency"] = 0;
+G2L["a"]["BorderSizePixel"] = 0;
+G2L["a"]["TextSize"] = 14;
+G2L["a"]["TextScaled"] = true;
+G2L["a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Bold, Enum.FontStyle.Normal);
+G2L["a"]["ZIndex"] = 26;
+G2L["a"]["BackgroundTransparency"] = 1;
+G2L["a"]["Size"] = UDim2.new(0, 25, 0, 25);
+G2L["a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["a"]["Text"] = [[-]];
+G2L["a"]["Name"] = [[Minimize]];
+G2L["a"]["Position"] = UDim2.new(0.842, 0, 0.03448, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Minimized
-G2L["b"] = Instance.new("BoolValue", G2L["4"]);
-G2L["b"]["Name"] = [[Minimized]];
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Minimize.min
+G2L["b"] = Instance.new("LocalScript", G2L["a"]);
+G2L["b"]["Name"] = [[min]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.InputShield
-G2L["c"] = Instance.new("Frame", G2L["4"]);
-G2L["c"]["Visible"] = false;
-G2L["c"]["Active"] = true;
-G2L["c"]["ZIndex"] = 24;
-G2L["c"]["BorderSizePixel"] = 0;
-G2L["c"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
-G2L["c"]["Size"] = UDim2.new(0.82044, 0, 1, 0);
-G2L["c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["c"]["Name"] = [[InputShield]];
-G2L["c"]["BackgroundTransparency"] = 1;
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Minimized
+G2L["c"] = Instance.new("BoolValue", G2L["5"]);
+G2L["c"]["Name"] = [[Minimized]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2
-G2L["d"] = Instance.new("ScrollingFrame", G2L["2"]);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.InputShield
+G2L["d"] = Instance.new("Frame", G2L["5"]);
+G2L["d"]["Visible"] = false;
 G2L["d"]["Active"] = true;
+G2L["d"]["ZIndex"] = 24;
 G2L["d"]["BorderSizePixel"] = 0;
-G2L["d"]["Name"] = [[options2]];
-G2L["d"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["d"]["Size"] = UDim2.new(0, 324, 0, 471);
-G2L["d"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["d"]["Position"] = UDim2.new(0.352, 0, 0.058, 0);
+G2L["d"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+G2L["d"]["Size"] = UDim2.new(0.82044, 0, 1, 0);
 G2L["d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["d"]["Name"] = [[InputShield]];
 G2L["d"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.esp
-G2L["e"] = Instance.new("TextButton", G2L["d"]);
-G2L["e"]["TextWrapped"] = true;
-G2L["e"]["TextStrokeTransparency"] = 0;
+-- StarterPack.VynxClient.Vynx Universal Client.options2
+G2L["e"] = Instance.new("ScrollingFrame", G2L["3"]);
+G2L["e"]["Active"] = true;
 G2L["e"]["BorderSizePixel"] = 0;
-G2L["e"]["TextSize"] = 17;
-G2L["e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["e"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["e"]["ZIndex"] = 2;
-G2L["e"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["e"]["Name"] = [[options2]];
+G2L["e"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["e"]["Size"] = UDim2.new(0, 324, 0, 471);
+G2L["e"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["e"]["Position"] = UDim2.new(0.352, 0, 0.058, 0);
 G2L["e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["e"]["Text"] = [[ESP]];
-G2L["e"]["Name"] = [[esp]];
-G2L["e"]["Position"] = UDim2.new(0.07407, 0, 0.01298, 0);
+G2L["e"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.esp.esp
-G2L["f"] = Instance.new("LocalScript", G2L["e"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.esp
+G2L["f"] = Instance.new("TextButton", G2L["e"]);
+G2L["f"]["TextWrapped"] = true;
+G2L["f"]["TextStrokeTransparency"] = 0;
+G2L["f"]["BorderSizePixel"] = 0;
+G2L["f"]["TextSize"] = 17;
+G2L["f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["f"]["ZIndex"] = 2;
+G2L["f"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["f"]["Text"] = [[ESP]];
 G2L["f"]["Name"] = [[esp]];
+G2L["f"]["Position"] = UDim2.new(0.07407, 0, 0.01298, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.tracers
-G2L["10"] = Instance.new("TextButton", G2L["d"]);
-G2L["10"]["TextWrapped"] = true;
-G2L["10"]["TextStrokeTransparency"] = 0;
-G2L["10"]["BorderSizePixel"] = 0;
-G2L["10"]["TextSize"] = 17;
-G2L["10"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["10"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["10"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["10"]["ZIndex"] = 2;
-G2L["10"]["Size"] = UDim2.new(0, 286, 0, 23);
-G2L["10"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["10"]["Text"] = [[ESP Tracers]];
-G2L["10"]["Name"] = [[tracers]];
-G2L["10"]["Position"] = UDim2.new(0.07407, 0, 0.04498, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.esp.esp
+G2L["10"] = Instance.new("LocalScript", G2L["f"]);
+G2L["10"]["Name"] = [[esp]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.tracers.tracers
-G2L["11"] = Instance.new("LocalScript", G2L["10"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.tracers
+G2L["11"] = Instance.new("TextButton", G2L["e"]);
+G2L["11"]["TextWrapped"] = true;
+G2L["11"]["TextStrokeTransparency"] = 0;
+G2L["11"]["BorderSizePixel"] = 0;
+G2L["11"]["TextSize"] = 17;
+G2L["11"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["11"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["11"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["11"]["ZIndex"] = 2;
+G2L["11"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["11"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["11"]["Text"] = [[ESP Tracers]];
 G2L["11"]["Name"] = [[tracers]];
+G2L["11"]["Position"] = UDim2.new(0.07407, 0, 0.04498, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.fly
-G2L["12"] = Instance.new("TextButton", G2L["d"]);
-G2L["12"]["TextWrapped"] = true;
-G2L["12"]["TextStrokeTransparency"] = 0;
-G2L["12"]["BorderSizePixel"] = 0;
-G2L["12"]["TextSize"] = 17;
-G2L["12"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["12"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["12"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["12"]["ZIndex"] = 2;
-G2L["12"]["Size"] = UDim2.new(0, 286, 0, 23);
-G2L["12"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["12"]["Text"] = [[Fly (L)]];
-G2L["12"]["Name"] = [[fly]];
-G2L["12"]["Position"] = UDim2.new(0.07407, 0, 0.07598, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.tracers.tracers
+G2L["12"] = Instance.new("LocalScript", G2L["11"]);
+G2L["12"]["Name"] = [[tracers]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.fly.fly
-G2L["13"] = Instance.new("LocalScript", G2L["12"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fly
+G2L["13"] = Instance.new("TextButton", G2L["e"]);
+G2L["13"]["TextWrapped"] = true;
+G2L["13"]["TextStrokeTransparency"] = 0;
+G2L["13"]["BorderSizePixel"] = 0;
+G2L["13"]["TextSize"] = 17;
+G2L["13"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["13"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["13"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["13"]["ZIndex"] = 2;
+G2L["13"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["13"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["13"]["Text"] = [[Fly (L)]];
 G2L["13"]["Name"] = [[fly]];
+G2L["13"]["Position"] = UDim2.new(0.07407, 0, 0.07598, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.walk speed
-G2L["14"] = Instance.new("TextButton", G2L["d"]);
-G2L["14"]["TextWrapped"] = true;
-G2L["14"]["TextStrokeTransparency"] = 0;
-G2L["14"]["BorderSizePixel"] = 0;
-G2L["14"]["TextSize"] = 17;
-G2L["14"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["14"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["14"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["14"]["ZIndex"] = 2;
-G2L["14"]["Size"] = UDim2.new(0, 136, 0, 23);
-G2L["14"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["14"]["Text"] = [[Set Walkspeed]];
-G2L["14"]["Name"] = [[walk speed]];
-G2L["14"]["Position"] = UDim2.new(0.07716, 0, 0.20398, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fly.fly
+G2L["14"] = Instance.new("LocalScript", G2L["13"]);
+G2L["14"]["Name"] = [[fly]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.walk speed.walkspeed
-G2L["15"] = Instance.new("LocalScript", G2L["14"]);
-G2L["15"]["Name"] = [[walkspeed]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.walk speed
+G2L["15"] = Instance.new("TextButton", G2L["e"]);
+G2L["15"]["TextWrapped"] = true;
+G2L["15"]["TextStrokeTransparency"] = 0;
+G2L["15"]["BorderSizePixel"] = 0;
+G2L["15"]["TextSize"] = 17;
+G2L["15"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["15"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["15"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["15"]["ZIndex"] = 2;
+G2L["15"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["15"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["15"]["Text"] = [[Set Walkspeed]];
+G2L["15"]["Name"] = [[walk speed]];
+G2L["15"]["Position"] = UDim2.new(0.07716, 0, 0.20398, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.walk speed.TextBox
-G2L["16"] = Instance.new("TextBox", G2L["14"]);
-G2L["16"]["TextStrokeTransparency"] = 0;
-G2L["16"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["16"]["ZIndex"] = 2;
-G2L["16"]["BorderSizePixel"] = 0;
-G2L["16"]["TextWrapped"] = true;
-G2L["16"]["TextSize"] = 17;
-G2L["16"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["16"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["16"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["16"]["PlaceholderText"] = [[(Your Speed)]];
-G2L["16"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["16"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["16"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["16"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.walk speed.walkspeed
+G2L["16"] = Instance.new("LocalScript", G2L["15"]);
+G2L["16"]["Name"] = [[walkspeed]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.jump power
-G2L["17"] = Instance.new("TextButton", G2L["d"]);
-G2L["17"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.walk speed.TextBox
+G2L["17"] = Instance.new("TextBox", G2L["15"]);
 G2L["17"]["TextStrokeTransparency"] = 0;
+G2L["17"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["17"]["ZIndex"] = 2;
 G2L["17"]["BorderSizePixel"] = 0;
+G2L["17"]["TextWrapped"] = true;
 G2L["17"]["TextSize"] = 17;
 G2L["17"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["17"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["17"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["17"]["ZIndex"] = 2;
-G2L["17"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["17"]["PlaceholderText"] = [[(Your Speed)]];
+G2L["17"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["17"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["17"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["17"]["Text"] = [[Set JumpPower]];
-G2L["17"]["Name"] = [[jump power]];
-G2L["17"]["Position"] = UDim2.new(0.07716, 0, 0.23498, 0);
+G2L["17"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.jump power.jumppower
-G2L["18"] = Instance.new("LocalScript", G2L["17"]);
-G2L["18"]["Name"] = [[jumppower]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.jump power
+G2L["18"] = Instance.new("TextButton", G2L["e"]);
+G2L["18"]["TextWrapped"] = true;
+G2L["18"]["TextStrokeTransparency"] = 0;
+G2L["18"]["BorderSizePixel"] = 0;
+G2L["18"]["TextSize"] = 17;
+G2L["18"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["18"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["18"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["18"]["ZIndex"] = 2;
+G2L["18"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["18"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["18"]["Text"] = [[Set JumpPower]];
+G2L["18"]["Name"] = [[jump power]];
+G2L["18"]["Position"] = UDim2.new(0.07716, 0, 0.23498, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.jump power.TextBox
-G2L["19"] = Instance.new("TextBox", G2L["17"]);
-G2L["19"]["TextStrokeTransparency"] = 0;
-G2L["19"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["19"]["ZIndex"] = 2;
-G2L["19"]["BorderSizePixel"] = 0;
-G2L["19"]["TextWrapped"] = true;
-G2L["19"]["TextSize"] = 17;
-G2L["19"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["19"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["19"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["19"]["PlaceholderText"] = [[(Your JumpPower)]];
-G2L["19"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["19"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["19"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["19"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.jump power.jumppower
+G2L["19"] = Instance.new("LocalScript", G2L["18"]);
+G2L["19"]["Name"] = [[jumppower]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.teleport
-G2L["1a"] = Instance.new("TextButton", G2L["d"]);
-G2L["1a"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.jump power.TextBox
+G2L["1a"] = Instance.new("TextBox", G2L["18"]);
 G2L["1a"]["TextStrokeTransparency"] = 0;
+G2L["1a"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1a"]["ZIndex"] = 2;
 G2L["1a"]["BorderSizePixel"] = 0;
+G2L["1a"]["TextWrapped"] = true;
 G2L["1a"]["TextSize"] = 17;
 G2L["1a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["1a"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["1a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["1a"]["ZIndex"] = 2;
-G2L["1a"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["1a"]["PlaceholderText"] = [[(Your JumpPower)]];
+G2L["1a"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["1a"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["1a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1a"]["Text"] = [[Teleport To]];
-G2L["1a"]["Name"] = [[teleport]];
-G2L["1a"]["Position"] = UDim2.new(0.08025, 0, 0.34398, 0);
+G2L["1a"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.teleport.teleport
-G2L["1b"] = Instance.new("LocalScript", G2L["1a"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.teleport
+G2L["1b"] = Instance.new("TextButton", G2L["e"]);
+G2L["1b"]["TextWrapped"] = true;
+G2L["1b"]["TextStrokeTransparency"] = 0;
+G2L["1b"]["BorderSizePixel"] = 0;
+G2L["1b"]["TextSize"] = 17;
+G2L["1b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1b"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["1b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1b"]["ZIndex"] = 2;
+G2L["1b"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["1b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1b"]["Text"] = [[Teleport To]];
 G2L["1b"]["Name"] = [[teleport]];
+G2L["1b"]["Position"] = UDim2.new(0.08025, 0, 0.34398, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.teleport.TextBox
-G2L["1c"] = Instance.new("TextBox", G2L["1a"]);
-G2L["1c"]["TextStrokeTransparency"] = 0;
-G2L["1c"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1c"]["ZIndex"] = 2;
-G2L["1c"]["BorderSizePixel"] = 0;
-G2L["1c"]["TextWrapped"] = true;
-G2L["1c"]["TextSize"] = 17;
-G2L["1c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1c"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["1c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["1c"]["PlaceholderText"] = [[(Your Target)]];
-G2L["1c"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["1c"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["1c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1c"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.teleport.teleport
+G2L["1c"] = Instance.new("LocalScript", G2L["1b"]);
+G2L["1c"]["Name"] = [[teleport]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.fling
-G2L["1d"] = Instance.new("TextButton", G2L["d"]);
-G2L["1d"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.teleport.TextBox
+G2L["1d"] = Instance.new("TextBox", G2L["1b"]);
 G2L["1d"]["TextStrokeTransparency"] = 0;
+G2L["1d"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1d"]["ZIndex"] = 2;
 G2L["1d"]["BorderSizePixel"] = 0;
+G2L["1d"]["TextWrapped"] = true;
 G2L["1d"]["TextSize"] = 17;
 G2L["1d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["1d"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["1d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["1d"]["ZIndex"] = 2;
-G2L["1d"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["1d"]["PlaceholderText"] = [[(Your Target)]];
+G2L["1d"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["1d"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["1d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1d"]["Text"] = [[Fling]];
-G2L["1d"]["Name"] = [[fling]];
-G2L["1d"]["Position"] = UDim2.new(0.08025, 0, 0.37398, 0);
+G2L["1d"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.fling.fling
-G2L["1e"] = Instance.new("LocalScript", G2L["1d"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fling
+G2L["1e"] = Instance.new("TextButton", G2L["e"]);
+G2L["1e"]["TextWrapped"] = true;
+G2L["1e"]["TextStrokeTransparency"] = 0;
+G2L["1e"]["BorderSizePixel"] = 0;
+G2L["1e"]["TextSize"] = 17;
+G2L["1e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["1e"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["1e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["1e"]["ZIndex"] = 2;
+G2L["1e"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["1e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["1e"]["Text"] = [[Fling]];
 G2L["1e"]["Name"] = [[fling]];
+G2L["1e"]["Position"] = UDim2.new(0.08025, 0, 0.37398, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.fling.TextBox
-G2L["1f"] = Instance.new("TextBox", G2L["1d"]);
-G2L["1f"]["TextStrokeTransparency"] = 0;
-G2L["1f"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1f"]["ZIndex"] = 2;
-G2L["1f"]["BorderSizePixel"] = 0;
-G2L["1f"]["TextWrapped"] = true;
-G2L["1f"]["TextSize"] = 17;
-G2L["1f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["1f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["1f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["1f"]["PlaceholderText"] = [[(Your Target)]];
-G2L["1f"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["1f"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["1f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["1f"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fling.fling
+G2L["1f"] = Instance.new("LocalScript", G2L["1e"]);
+G2L["1f"]["Name"] = [[fling]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.void
-G2L["20"] = Instance.new("TextButton", G2L["d"]);
-G2L["20"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fling.TextBox
+G2L["20"] = Instance.new("TextBox", G2L["1e"]);
 G2L["20"]["TextStrokeTransparency"] = 0;
+G2L["20"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["20"]["ZIndex"] = 2;
 G2L["20"]["BorderSizePixel"] = 0;
+G2L["20"]["TextWrapped"] = true;
 G2L["20"]["TextSize"] = 17;
 G2L["20"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["20"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["20"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["20"]["ZIndex"] = 2;
-G2L["20"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["20"]["PlaceholderText"] = [[(Your Target)]];
+G2L["20"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["20"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["20"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["20"]["Text"] = [[Void]];
-G2L["20"]["Name"] = [[void]];
-G2L["20"]["Position"] = UDim2.new(0.08025, 0, 0.40598, 0);
+G2L["20"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.void.void
-G2L["21"] = Instance.new("LocalScript", G2L["20"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.void
+G2L["21"] = Instance.new("TextButton", G2L["e"]);
+G2L["21"]["TextWrapped"] = true;
+G2L["21"]["TextStrokeTransparency"] = 0;
+G2L["21"]["BorderSizePixel"] = 0;
+G2L["21"]["TextSize"] = 17;
+G2L["21"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["21"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["21"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["21"]["ZIndex"] = 2;
+G2L["21"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["21"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["21"]["Text"] = [[Void]];
 G2L["21"]["Name"] = [[void]];
+G2L["21"]["Position"] = UDim2.new(0.08025, 0, 0.40598, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.void.TextBox
-G2L["22"] = Instance.new("TextBox", G2L["20"]);
-G2L["22"]["TextStrokeTransparency"] = 0;
-G2L["22"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["22"]["ZIndex"] = 2;
-G2L["22"]["BorderSizePixel"] = 0;
-G2L["22"]["TextWrapped"] = true;
-G2L["22"]["TextSize"] = 17;
-G2L["22"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["22"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["22"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["22"]["PlaceholderText"] = [[(Your Target)]];
-G2L["22"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["22"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["22"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["22"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.void.void
+G2L["22"] = Instance.new("LocalScript", G2L["21"]);
+G2L["22"]["Name"] = [[void]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.noclip
-G2L["23"] = Instance.new("TextButton", G2L["d"]);
-G2L["23"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.void.TextBox
+G2L["23"] = Instance.new("TextBox", G2L["21"]);
 G2L["23"]["TextStrokeTransparency"] = 0;
+G2L["23"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["23"]["ZIndex"] = 2;
 G2L["23"]["BorderSizePixel"] = 0;
+G2L["23"]["TextWrapped"] = true;
 G2L["23"]["TextSize"] = 17;
 G2L["23"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["23"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["23"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["23"]["ZIndex"] = 2;
-G2L["23"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["23"]["PlaceholderText"] = [[(Your Target)]];
+G2L["23"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["23"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["23"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["23"]["Text"] = [[Noclip (C)]];
-G2L["23"]["Name"] = [[noclip]];
-G2L["23"]["Position"] = UDim2.new(0.07099, 0, 0.10898, 0);
+G2L["23"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.noclip.noclip
-G2L["24"] = Instance.new("LocalScript", G2L["23"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.noclip
+G2L["24"] = Instance.new("TextButton", G2L["e"]);
+G2L["24"]["TextWrapped"] = true;
+G2L["24"]["TextStrokeTransparency"] = 0;
+G2L["24"]["BorderSizePixel"] = 0;
+G2L["24"]["TextSize"] = 17;
+G2L["24"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["24"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["24"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["24"]["ZIndex"] = 2;
+G2L["24"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["24"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["24"]["Text"] = [[Noclip (C)]];
 G2L["24"]["Name"] = [[noclip]];
+G2L["24"]["Position"] = UDim2.new(0.07099, 0, 0.10898, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.labeled
-G2L["25"] = Instance.new("TextLabel", G2L["d"]);
-G2L["25"]["TextWrapped"] = true;
-G2L["25"]["TextStrokeTransparency"] = 0;
-G2L["25"]["ZIndex"] = 2;
-G2L["25"]["BorderSizePixel"] = 0;
-G2L["25"]["TextSize"] = 17;
-G2L["25"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["25"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["25"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["25"]["BackgroundTransparency"] = 1;
-G2L["25"]["Size"] = UDim2.new(0, 200, 0, 38);
-G2L["25"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["25"]["Text"] = [[Targeted]];
-G2L["25"]["Name"] = [[labeled]];
-G2L["25"]["Position"] = UDim2.new(0.201, 0, 0.29898, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.noclip.noclip
+G2L["25"] = Instance.new("LocalScript", G2L["24"]);
+G2L["25"]["Name"] = [[noclip]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.joinplayer
-G2L["26"] = Instance.new("TextButton", G2L["d"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.labeled
+G2L["26"] = Instance.new("TextLabel", G2L["e"]);
 G2L["26"]["TextWrapped"] = true;
 G2L["26"]["TextStrokeTransparency"] = 0;
+G2L["26"]["ZIndex"] = 2;
 G2L["26"]["BorderSizePixel"] = 0;
 G2L["26"]["TextSize"] = 17;
-G2L["26"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["26"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["26"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["26"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["26"]["ZIndex"] = 2;
-G2L["26"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["26"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["26"]["BackgroundTransparency"] = 1;
+G2L["26"]["Size"] = UDim2.new(0, 200, 0, 38);
 G2L["26"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["26"]["Text"] = [[Join Player]];
-G2L["26"]["Name"] = [[joinplayer]];
-G2L["26"]["Position"] = UDim2.new(0.07716, 0, 0.46998, 0);
+G2L["26"]["Text"] = [[Targeted]];
+G2L["26"]["Name"] = [[labeled]];
+G2L["26"]["Position"] = UDim2.new(0.201, 0, 0.29898, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.joinplayer.joinplayer
-G2L["27"] = Instance.new("LocalScript", G2L["26"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.joinplayer
+G2L["27"] = Instance.new("TextButton", G2L["e"]);
+G2L["27"]["TextWrapped"] = true;
+G2L["27"]["TextStrokeTransparency"] = 0;
+G2L["27"]["BorderSizePixel"] = 0;
+G2L["27"]["TextSize"] = 17;
+G2L["27"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["27"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["27"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["27"]["ZIndex"] = 2;
+G2L["27"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["27"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["27"]["Text"] = [[Join Player]];
 G2L["27"]["Name"] = [[joinplayer]];
+G2L["27"]["Position"] = UDim2.new(0.07716, 0, 0.46998, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.joinplayer.TextBox
-G2L["28"] = Instance.new("TextBox", G2L["26"]);
-G2L["28"]["TextStrokeTransparency"] = 0;
-G2L["28"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["28"]["ZIndex"] = 2;
-G2L["28"]["BorderSizePixel"] = 0;
-G2L["28"]["TextWrapped"] = true;
-G2L["28"]["TextSize"] = 17;
-G2L["28"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["28"]["TextScaled"] = true;
-G2L["28"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["28"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["28"]["PlaceholderText"] = [[(Player Id)]];
-G2L["28"]["Size"] = UDim2.new(0, 61, 0, 23);
-G2L["28"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["28"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["28"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.joinplayer.joinplayer
+G2L["28"] = Instance.new("LocalScript", G2L["27"]);
+G2L["28"]["Name"] = [[joinplayer]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.joinplayer.TextBox1
-G2L["29"] = Instance.new("TextBox", G2L["26"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.joinplayer.TextBox
+G2L["29"] = Instance.new("TextBox", G2L["27"]);
 G2L["29"]["TextStrokeTransparency"] = 0;
-G2L["29"]["Name"] = [[TextBox1]];
 G2L["29"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["29"]["ZIndex"] = 2;
 G2L["29"]["BorderSizePixel"] = 0;
@@ -517,254 +502,258 @@ G2L["29"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["29"]["TextScaled"] = true;
 G2L["29"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["29"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["29"]["PlaceholderText"] = [[(Game Id)]];
+G2L["29"]["PlaceholderText"] = [[(Player Id)]];
 G2L["29"]["Size"] = UDim2.new(0, 61, 0, 23);
-G2L["29"]["Position"] = UDim2.new(1.63396, 0, 0, 0);
+G2L["29"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["29"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["29"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.godmode
-G2L["2a"] = Instance.new("TextButton", G2L["d"]);
-G2L["2a"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.joinplayer.TextBox1
+G2L["2a"] = Instance.new("TextBox", G2L["27"]);
 G2L["2a"]["TextStrokeTransparency"] = 0;
+G2L["2a"]["Name"] = [[TextBox1]];
+G2L["2a"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2a"]["ZIndex"] = 2;
 G2L["2a"]["BorderSizePixel"] = 0;
+G2L["2a"]["TextWrapped"] = true;
 G2L["2a"]["TextSize"] = 17;
 G2L["2a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2a"]["TextScaled"] = true;
 G2L["2a"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["2a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["2a"]["ZIndex"] = 2;
-G2L["2a"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["2a"]["PlaceholderText"] = [[(Game Id)]];
+G2L["2a"]["Size"] = UDim2.new(0, 61, 0, 23);
+G2L["2a"]["Position"] = UDim2.new(1.63396, 0, 0, 0);
 G2L["2a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2a"]["Text"] = [[God Mode]];
-G2L["2a"]["Name"] = [[godmode]];
-G2L["2a"]["Position"] = UDim2.new(0.07099, 0, 0.14098, 0);
+G2L["2a"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.godmode.godmode
-G2L["2b"] = Instance.new("LocalScript", G2L["2a"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.godmode
+G2L["2b"] = Instance.new("TextButton", G2L["e"]);
+G2L["2b"]["TextWrapped"] = true;
+G2L["2b"]["TextStrokeTransparency"] = 0;
+G2L["2b"]["BorderSizePixel"] = 0;
+G2L["2b"]["TextSize"] = 17;
+G2L["2b"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2b"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["2b"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2b"]["ZIndex"] = 2;
+G2L["2b"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["2b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2b"]["Text"] = [[God Mode]];
 G2L["2b"]["Name"] = [[godmode]];
+G2L["2b"]["Position"] = UDim2.new(0.07099, 0, 0.14098, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.xray
-G2L["2c"] = Instance.new("TextButton", G2L["d"]);
-G2L["2c"]["TextWrapped"] = true;
-G2L["2c"]["TextStrokeTransparency"] = 0;
-G2L["2c"]["BorderSizePixel"] = 0;
-G2L["2c"]["TextSize"] = 17;
-G2L["2c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2c"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["2c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["2c"]["ZIndex"] = 2;
-G2L["2c"]["Size"] = UDim2.new(0, 286, 0, 23);
-G2L["2c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2c"]["Text"] = [[X-Ray (X)]];
-G2L["2c"]["Name"] = [[xray]];
-G2L["2c"]["Position"] = UDim2.new(0.07099, 0, 0.17198, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.godmode.godmode
+G2L["2c"] = Instance.new("LocalScript", G2L["2b"]);
+G2L["2c"]["Name"] = [[godmode]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.xray.xray
-G2L["2d"] = Instance.new("LocalScript", G2L["2c"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.xray
+G2L["2d"] = Instance.new("TextButton", G2L["e"]);
+G2L["2d"]["TextWrapped"] = true;
+G2L["2d"]["TextStrokeTransparency"] = 0;
+G2L["2d"]["BorderSizePixel"] = 0;
+G2L["2d"]["TextSize"] = 17;
+G2L["2d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2d"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["2d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2d"]["ZIndex"] = 2;
+G2L["2d"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["2d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2d"]["Text"] = [[X-Ray (X)]];
 G2L["2d"]["Name"] = [[xray]];
+G2L["2d"]["Position"] = UDim2.new(0.07099, 0, 0.17198, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.bring
-G2L["2e"] = Instance.new("TextButton", G2L["d"]);
-G2L["2e"]["TextWrapped"] = true;
-G2L["2e"]["TextStrokeTransparency"] = 0;
-G2L["2e"]["BorderSizePixel"] = 0;
-G2L["2e"]["TextSize"] = 17;
-G2L["2e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["2e"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["2e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["2e"]["ZIndex"] = 2;
-G2L["2e"]["Size"] = UDim2.new(0, 136, 0, 23);
-G2L["2e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["2e"]["Text"] = [[Bring Player]];
-G2L["2e"]["Name"] = [[bring]];
-G2L["2e"]["Position"] = UDim2.new(0.08025, 0, 0.43798, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.xray.xray
+G2L["2e"] = Instance.new("LocalScript", G2L["2d"]);
+G2L["2e"]["Name"] = [[xray]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.bring.bring
-G2L["2f"] = Instance.new("LocalScript", G2L["2e"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.bring
+G2L["2f"] = Instance.new("TextButton", G2L["e"]);
+G2L["2f"]["TextWrapped"] = true;
+G2L["2f"]["TextStrokeTransparency"] = 0;
+G2L["2f"]["BorderSizePixel"] = 0;
+G2L["2f"]["TextSize"] = 17;
+G2L["2f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["2f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["2f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["2f"]["ZIndex"] = 2;
+G2L["2f"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["2f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["2f"]["Text"] = [[Bring Player]];
 G2L["2f"]["Name"] = [[bring]];
+G2L["2f"]["Position"] = UDim2.new(0.08025, 0, 0.43798, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.bring.TextBox
-G2L["30"] = Instance.new("TextBox", G2L["2e"]);
-G2L["30"]["TextStrokeTransparency"] = 0;
-G2L["30"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["30"]["ZIndex"] = 2;
-G2L["30"]["BorderSizePixel"] = 0;
-G2L["30"]["TextWrapped"] = true;
-G2L["30"]["TextSize"] = 17;
-G2L["30"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["30"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["30"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["30"]["PlaceholderText"] = [[(Your Target)]];
-G2L["30"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["30"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["30"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["30"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.bring.bring
+G2L["30"] = Instance.new("LocalScript", G2L["2f"]);
+G2L["30"]["Name"] = [[bring]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.goto pos
-G2L["31"] = Instance.new("TextButton", G2L["d"]);
-G2L["31"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.bring.TextBox
+G2L["31"] = Instance.new("TextBox", G2L["2f"]);
 G2L["31"]["TextStrokeTransparency"] = 0;
+G2L["31"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["31"]["ZIndex"] = 2;
 G2L["31"]["BorderSizePixel"] = 0;
+G2L["31"]["TextWrapped"] = true;
 G2L["31"]["TextSize"] = 17;
 G2L["31"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["31"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["31"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["31"]["ZIndex"] = 2;
-G2L["31"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["31"]["PlaceholderText"] = [[(Your Target)]];
+G2L["31"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["31"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["31"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["31"]["Text"] = [[Goto Position]];
-G2L["31"]["Name"] = [[goto pos]];
-G2L["31"]["Position"] = UDim2.new(0.08025, 0, 0.50298, 0);
+G2L["31"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.goto pos.goto
-G2L["32"] = Instance.new("LocalScript", G2L["31"]);
-G2L["32"]["Name"] = [[goto]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.goto pos
+G2L["32"] = Instance.new("TextButton", G2L["e"]);
+G2L["32"]["TextWrapped"] = true;
+G2L["32"]["TextStrokeTransparency"] = 0;
+G2L["32"]["BorderSizePixel"] = 0;
+G2L["32"]["TextSize"] = 17;
+G2L["32"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["32"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["32"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["32"]["ZIndex"] = 2;
+G2L["32"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["32"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["32"]["Text"] = [[Goto Position]];
+G2L["32"]["Name"] = [[goto pos]];
+G2L["32"]["Position"] = UDim2.new(0.08025, 0, 0.50298, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.goto pos.TextBox
-G2L["33"] = Instance.new("TextBox", G2L["31"]);
-G2L["33"]["TextStrokeTransparency"] = 0;
-G2L["33"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["33"]["ZIndex"] = 2;
-G2L["33"]["BorderSizePixel"] = 0;
-G2L["33"]["TextWrapped"] = true;
-G2L["33"]["TextSize"] = 17;
-G2L["33"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["33"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["33"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["33"]["PlaceholderText"] = [[(Your TargetPos)]];
-G2L["33"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["33"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["33"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["33"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.goto pos.goto
+G2L["33"] = Instance.new("LocalScript", G2L["32"]);
+G2L["33"]["Name"] = [[goto]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.Seperator
-G2L["34"] = Instance.new("Frame", G2L["d"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.goto pos.TextBox
+G2L["34"] = Instance.new("TextBox", G2L["32"]);
+G2L["34"]["TextStrokeTransparency"] = 0;
+G2L["34"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["34"]["ZIndex"] = 2;
 G2L["34"]["BorderSizePixel"] = 0;
-G2L["34"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
-G2L["34"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["34"]["Position"] = UDim2.new(0.07407, 0, 0.316, 0);
+G2L["34"]["TextWrapped"] = true;
+G2L["34"]["TextSize"] = 17;
+G2L["34"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["34"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["34"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["34"]["PlaceholderText"] = [[(Your TargetPos)]];
+G2L["34"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["34"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["34"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["34"]["Name"] = [[Seperator]];
+G2L["34"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.Seperator
-G2L["35"] = Instance.new("Frame", G2L["d"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.Seperator
+G2L["35"] = Instance.new("Frame", G2L["e"]);
 G2L["35"]["ZIndex"] = 2;
 G2L["35"]["BorderSizePixel"] = 0;
 G2L["35"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["35"]["Size"] = UDim2.new(0, 105, 0, 4);
-G2L["35"]["Position"] = UDim2.new(0.62654, 0, 0.316, 0);
+G2L["35"]["Position"] = UDim2.new(0.07407, 0, 0.316, 0);
 G2L["35"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["35"]["Name"] = [[Seperator]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.spectate
-G2L["36"] = Instance.new("TextButton", G2L["d"]);
-G2L["36"]["TextWrapped"] = true;
-G2L["36"]["TextStrokeTransparency"] = 0;
-G2L["36"]["BorderSizePixel"] = 0;
-G2L["36"]["TextSize"] = 17;
-G2L["36"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["36"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["36"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.Seperator
+G2L["36"] = Instance.new("Frame", G2L["e"]);
 G2L["36"]["ZIndex"] = 2;
-G2L["36"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["36"]["BorderSizePixel"] = 0;
+G2L["36"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
+G2L["36"]["Size"] = UDim2.new(0, 105, 0, 4);
+G2L["36"]["Position"] = UDim2.new(0.62654, 0, 0.316, 0);
 G2L["36"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["36"]["Text"] = [[Spectate Player]];
-G2L["36"]["Name"] = [[spectate]];
-G2L["36"]["Position"] = UDim2.new(0.08025, 0, 0.53598, 0);
+G2L["36"]["Name"] = [[Seperator]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.spectate.spectate
-G2L["37"] = Instance.new("LocalScript", G2L["36"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.spectate
+G2L["37"] = Instance.new("TextButton", G2L["e"]);
+G2L["37"]["TextWrapped"] = true;
+G2L["37"]["TextStrokeTransparency"] = 0;
+G2L["37"]["BorderSizePixel"] = 0;
+G2L["37"]["TextSize"] = 17;
+G2L["37"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["37"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["37"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["37"]["ZIndex"] = 2;
+G2L["37"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["37"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["37"]["Text"] = [[Spectate Player]];
 G2L["37"]["Name"] = [[spectate]];
+G2L["37"]["Position"] = UDim2.new(0.08025, 0, 0.53598, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.spectate.TextBox
-G2L["38"] = Instance.new("TextBox", G2L["36"]);
-G2L["38"]["TextStrokeTransparency"] = 0;
-G2L["38"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["38"]["ZIndex"] = 2;
-G2L["38"]["BorderSizePixel"] = 0;
-G2L["38"]["TextWrapped"] = true;
-G2L["38"]["TextSize"] = 17;
-G2L["38"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["38"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["38"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["38"]["PlaceholderText"] = [[(Your Target)]];
-G2L["38"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["38"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
-G2L["38"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["38"]["Text"] = [[]];
+-- StarterPack.VynxClient.Vynx Universal Client.options2.spectate.spectate
+G2L["38"] = Instance.new("LocalScript", G2L["37"]);
+G2L["38"]["Name"] = [[spectate]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.rejoin
-G2L["39"] = Instance.new("TextButton", G2L["d"]);
-G2L["39"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.spectate.TextBox
+G2L["39"] = Instance.new("TextBox", G2L["37"]);
 G2L["39"]["TextStrokeTransparency"] = 0;
+G2L["39"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["39"]["ZIndex"] = 2;
 G2L["39"]["BorderSizePixel"] = 0;
+G2L["39"]["TextWrapped"] = true;
 G2L["39"]["TextSize"] = 17;
 G2L["39"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["39"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["39"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["39"]["ZIndex"] = 2;
-G2L["39"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["39"]["PlaceholderText"] = [[(Your Target)]];
+G2L["39"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["39"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["39"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["39"]["Text"] = [[Rejoin]];
-G2L["39"]["Name"] = [[rejoin]];
-G2L["39"]["Position"] = UDim2.new(0.07099, 0, 0.26798, 0);
+G2L["39"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options2.rejoin.rejoin
-G2L["3a"] = Instance.new("LocalScript", G2L["39"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.rejoin
+G2L["3a"] = Instance.new("TextButton", G2L["e"]);
+G2L["3a"]["TextWrapped"] = true;
+G2L["3a"]["TextStrokeTransparency"] = 0;
+G2L["3a"]["BorderSizePixel"] = 0;
+G2L["3a"]["TextSize"] = 17;
+G2L["3a"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3a"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["3a"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["3a"]["ZIndex"] = 2;
+G2L["3a"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["3a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3a"]["Text"] = [[Rejoin]];
 G2L["3a"]["Name"] = [[rejoin]];
+G2L["3a"]["Position"] = UDim2.new(0.07099, 0, 0.26798, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3
-G2L["3b"] = Instance.new("ScrollingFrame", G2L["2"]);
-G2L["3b"]["Visible"] = false;
-G2L["3b"]["Active"] = true;
-G2L["3b"]["Interactable"] = false;
-G2L["3b"]["BorderSizePixel"] = 0;
-G2L["3b"]["Name"] = [[options3]];
-G2L["3b"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3b"]["Size"] = UDim2.new(0, 308, 0, 471);
-G2L["3b"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3b"]["Position"] = UDim2.new(0.38226, 0, 0.058, 0);
-G2L["3b"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3b"]["BackgroundTransparency"] = 1;
+-- StarterPack.VynxClient.Vynx Universal Client.options2.rejoin.rejoin
+G2L["3b"] = Instance.new("LocalScript", G2L["3a"]);
+G2L["3b"]["Name"] = [[rejoin]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.btools
-G2L["3c"] = Instance.new("TextButton", G2L["3b"]);
-G2L["3c"]["TextWrapped"] = true;
-G2L["3c"]["TextStrokeTransparency"] = 0;
+-- StarterPack.VynxClient.Vynx Universal Client.options3
+G2L["3c"] = Instance.new("ScrollingFrame", G2L["3"]);
+G2L["3c"]["Visible"] = false;
+G2L["3c"]["Active"] = true;
+G2L["3c"]["Interactable"] = false;
 G2L["3c"]["BorderSizePixel"] = 0;
-G2L["3c"]["TextSize"] = 17;
-G2L["3c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["3c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["3c"]["Size"] = UDim2.new(0, 286, 0, 23);
+G2L["3c"]["Name"] = [[options3]];
+G2L["3c"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["3c"]["Size"] = UDim2.new(0, 308, 0, 471);
+G2L["3c"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["3c"]["Position"] = UDim2.new(0.38226, 0, 0.058, 0);
 G2L["3c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3c"]["Text"] = [[Building Tools]];
-G2L["3c"]["Name"] = [[btools]];
-G2L["3c"]["Position"] = UDim2.new(0.02862, 0, 0.03098, 0);
+G2L["3c"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.bring other
-G2L["3d"] = Instance.new("TextButton", G2L["3b"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options3.btools
+G2L["3d"] = Instance.new("TextButton", G2L["3c"]);
 G2L["3d"]["TextWrapped"] = true;
 G2L["3d"]["TextStrokeTransparency"] = 0;
 G2L["3d"]["BorderSizePixel"] = 0;
@@ -774,13 +763,13 @@ G2L["3d"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["3d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["3d"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["3d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3d"]["Text"] = [[Bring All]];
-G2L["3d"]["Name"] = [[bring other]];
-G2L["3d"]["Position"] = UDim2.new(0.02862, 0, 0.06598, 0);
+G2L["3d"]["Text"] = [[Building Tools]];
+G2L["3d"]["Name"] = [[btools]];
+G2L["3d"]["Position"] = UDim2.new(0.02862, 0, 0.03098, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.bring other
-G2L["3e"] = Instance.new("TextButton", G2L["3b"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options3.bring other
+G2L["3e"] = Instance.new("TextButton", G2L["3c"]);
 G2L["3e"]["TextWrapped"] = true;
 G2L["3e"]["TextStrokeTransparency"] = 0;
 G2L["3e"]["BorderSizePixel"] = 0;
@@ -795,8 +784,8 @@ G2L["3e"]["Name"] = [[bring other]];
 G2L["3e"]["Position"] = UDim2.new(0.02862, 0, 0.06598, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.kill other
-G2L["3f"] = Instance.new("TextButton", G2L["3b"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options3.bring other
+G2L["3f"] = Instance.new("TextButton", G2L["3c"]);
 G2L["3f"]["TextWrapped"] = true;
 G2L["3f"]["TextStrokeTransparency"] = 0;
 G2L["3f"]["BorderSizePixel"] = 0;
@@ -806,13 +795,13 @@ G2L["3f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["3f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["3f"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["3f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["3f"]["Text"] = [[Kill Others]];
-G2L["3f"]["Name"] = [[kill other]];
-G2L["3f"]["Position"] = UDim2.new(0.02862, 0, 0.10398, 0);
+G2L["3f"]["Text"] = [[Bring All]];
+G2L["3f"]["Name"] = [[bring other]];
+G2L["3f"]["Position"] = UDim2.new(0.02862, 0, 0.06598, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.gear
-G2L["40"] = Instance.new("TextButton", G2L["3b"]);
+-- StarterPack.VynxClient.Vynx Universal Client.options3.kill other
+G2L["40"] = Instance.new("TextButton", G2L["3c"]);
 G2L["40"]["TextWrapped"] = true;
 G2L["40"]["TextStrokeTransparency"] = 0;
 G2L["40"]["BorderSizePixel"] = 0;
@@ -820,276 +809,371 @@ G2L["40"]["TextSize"] = 17;
 G2L["40"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["40"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["40"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["40"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["40"]["Size"] = UDim2.new(0, 286, 0, 23);
 G2L["40"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["40"]["Text"] = [[ Gear]];
-G2L["40"]["Name"] = [[gear]];
-G2L["40"]["Position"] = UDim2.new(0.02862, 0, 0.14198, 0);
+G2L["40"]["Text"] = [[Kill Others]];
+G2L["40"]["Name"] = [[kill other]];
+G2L["40"]["Position"] = UDim2.new(0.02862, 0, 0.10398, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.gear.TextBox
-G2L["41"] = Instance.new("TextBox", G2L["40"]);
-G2L["41"]["TextStrokeTransparency"] = 0;
-G2L["41"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["41"]["BorderSizePixel"] = 0;
+-- StarterPack.VynxClient.Vynx Universal Client.options3.gear
+G2L["41"] = Instance.new("TextButton", G2L["3c"]);
 G2L["41"]["TextWrapped"] = true;
+G2L["41"]["TextStrokeTransparency"] = 0;
+G2L["41"]["BorderSizePixel"] = 0;
 G2L["41"]["TextSize"] = 17;
 G2L["41"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["41"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["41"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["41"]["PlaceholderText"] = [[(Your Gear ID)]];
-G2L["41"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["41"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
+G2L["41"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["41"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["41"]["Text"] = [[]];
+G2L["41"]["Text"] = [[ Gear]];
+G2L["41"]["Name"] = [[gear]];
+G2L["41"]["Position"] = UDim2.new(0.02862, 0, 0.14198, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.gear all
-G2L["42"] = Instance.new("TextButton", G2L["3b"]);
-G2L["42"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options3.gear.TextBox
+G2L["42"] = Instance.new("TextBox", G2L["41"]);
 G2L["42"]["TextStrokeTransparency"] = 0;
+G2L["42"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["42"]["BorderSizePixel"] = 0;
+G2L["42"]["TextWrapped"] = true;
 G2L["42"]["TextSize"] = 17;
 G2L["42"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["42"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["42"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["42"]["Size"] = UDim2.new(0, 136, 0, 23);
+G2L["42"]["PlaceholderText"] = [[(Your Gear ID)]];
+G2L["42"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["42"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["42"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["42"]["Text"] = [[ Gear All]];
-G2L["42"]["Name"] = [[gear all]];
-G2L["42"]["Position"] = UDim2.new(0.02862, 0, 0.17898, 0);
+G2L["42"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.gear all.TextBox
-G2L["43"] = Instance.new("TextBox", G2L["42"]);
-G2L["43"]["TextStrokeTransparency"] = 0;
-G2L["43"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["43"]["BorderSizePixel"] = 0;
+-- StarterPack.VynxClient.Vynx Universal Client.options3.gear all
+G2L["43"] = Instance.new("TextButton", G2L["3c"]);
 G2L["43"]["TextWrapped"] = true;
+G2L["43"]["TextStrokeTransparency"] = 0;
+G2L["43"]["BorderSizePixel"] = 0;
 G2L["43"]["TextSize"] = 17;
 G2L["43"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["43"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
 G2L["43"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["43"]["PlaceholderText"] = [[(Your Gear ID)]];
-G2L["43"]["Size"] = UDim2.new(0, 137, 0, 23);
-G2L["43"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
+G2L["43"]["Size"] = UDim2.new(0, 136, 0, 23);
 G2L["43"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["43"]["Text"] = [[]];
+G2L["43"]["Text"] = [[ Gear All]];
+G2L["43"]["Name"] = [[gear all]];
+G2L["43"]["Position"] = UDim2.new(0.02862, 0, 0.17898, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.options3.labeled
-G2L["44"] = Instance.new("TextLabel", G2L["3b"]);
-G2L["44"]["TextWrapped"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.options3.gear all.TextBox
+G2L["44"] = Instance.new("TextBox", G2L["43"]);
 G2L["44"]["TextStrokeTransparency"] = 0;
+G2L["44"]["PlaceholderColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["44"]["BorderSizePixel"] = 0;
+G2L["44"]["TextWrapped"] = true;
 G2L["44"]["TextSize"] = 17;
-G2L["44"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["44"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
 G2L["44"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["44"]["BackgroundTransparency"] = 0.75;
-G2L["44"]["Size"] = UDim2.new(0, 295, 0, 471);
+G2L["44"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["44"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["44"]["PlaceholderText"] = [[(Your Gear ID)]];
+G2L["44"]["Size"] = UDim2.new(0, 137, 0, 23);
+G2L["44"]["Position"] = UDim2.new(1.08984, 0, 0, 0);
 G2L["44"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["44"]["Text"] = [[Your Executor Does Not Support Vynx's Serverside Options]];
-G2L["44"]["Name"] = [[labeled]];
+G2L["44"]["Text"] = [[]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side
-G2L["45"] = Instance.new("Frame", G2L["2"]);
-G2L["45"]["ZIndex"] = 0;
+-- StarterPack.VynxClient.Vynx Universal Client.options3.labeled
+G2L["45"] = Instance.new("TextLabel", G2L["3c"]);
+G2L["45"]["TextWrapped"] = true;
+G2L["45"]["TextStrokeTransparency"] = 0;
 G2L["45"]["BorderSizePixel"] = 0;
+G2L["45"]["TextSize"] = 17;
 G2L["45"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["45"]["Size"] = UDim2.new(0, 199, 0, 467);
-G2L["45"]["Position"] = UDim2.new(0, 0, 0.06595, 0);
+G2L["45"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["45"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["45"]["BackgroundTransparency"] = 0.75;
+G2L["45"]["Size"] = UDim2.new(0, 295, 0, 471);
 G2L["45"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["45"]["Name"] = [[Side]];
-G2L["45"]["BackgroundTransparency"] = 1;
+G2L["45"]["Text"] = [[Your Executor Does Not Support Vynx's Serverside Options]];
+G2L["45"]["Name"] = [[labeled]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.serverlist
-G2L["46"] = Instance.new("TextLabel", G2L["45"]);
-G2L["46"]["TextWrapped"] = true;
-G2L["46"]["TextStrokeTransparency"] = 0;
-G2L["46"]["ZIndex"] = 2;
+-- StarterPack.VynxClient.Vynx Universal Client.Side
+G2L["46"] = Instance.new("Frame", G2L["3"]);
+G2L["46"]["ZIndex"] = 0;
 G2L["46"]["BorderSizePixel"] = 0;
-G2L["46"]["TextSize"] = 17;
-G2L["46"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["46"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["46"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["46"]["Size"] = UDim2.new(0, 184, 0, 213);
+G2L["46"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["46"]["Size"] = UDim2.new(0, 199, 0, 467);
+G2L["46"]["Position"] = UDim2.new(0, 0, 0.06595, 0);
 G2L["46"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["46"]["Text"] = [[Server List]];
-G2L["46"]["Name"] = [[serverlist]];
-G2L["46"]["Position"] = UDim2.new(0.03584, 0, 0.33403, 0);
+G2L["46"]["Name"] = [[Side]];
+G2L["46"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.serverlist.serverlist
-G2L["47"] = Instance.new("LocalScript", G2L["46"]);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.serverlist
+G2L["47"] = Instance.new("TextLabel", G2L["46"]);
+G2L["47"]["TextWrapped"] = true;
+G2L["47"]["TextStrokeTransparency"] = 0;
+G2L["47"]["ZIndex"] = 2;
+G2L["47"]["BorderSizePixel"] = 0;
+G2L["47"]["TextSize"] = 17;
+G2L["47"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["47"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["47"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["47"]["Size"] = UDim2.new(0, 184, 0, 213);
+G2L["47"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["47"]["Text"] = [[Server List]];
 G2L["47"]["Name"] = [[serverlist]];
+G2L["47"]["Position"] = UDim2.new(0.03584, 0, 0.33403, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.serverlist.name
-G2L["48"] = Instance.new("TextLabel", G2L["46"]);
-G2L["48"]["TextWrapped"] = true;
-G2L["48"]["TextStrokeTransparency"] = 0;
-G2L["48"]["ZIndex"] = 2;
-G2L["48"]["BorderSizePixel"] = 0;
-G2L["48"]["TextSize"] = 17;
-G2L["48"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["48"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["48"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["48"]["BackgroundTransparency"] = 1;
-G2L["48"]["Size"] = UDim2.new(0, 184, 0, 63);
-G2L["48"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["48"]["Text"] = [[Server List]];
-G2L["48"]["Name"] = [[name]];
-G2L["48"]["Position"] = UDim2.new(0, 0, -0.28636, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.serverlist.serverlist
+G2L["48"] = Instance.new("LocalScript", G2L["47"]);
+G2L["48"]["Name"] = [[serverlist]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1
-G2L["49"] = Instance.new("ScrollingFrame", G2L["45"]);
-G2L["49"]["Active"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.Side.serverlist.name
+G2L["49"] = Instance.new("TextLabel", G2L["47"]);
+G2L["49"]["TextWrapped"] = true;
+G2L["49"]["TextStrokeTransparency"] = 0;
+G2L["49"]["ZIndex"] = 2;
 G2L["49"]["BorderSizePixel"] = 0;
-G2L["49"]["Name"] = [[options1]];
+G2L["49"]["TextSize"] = 17;
 G2L["49"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["49"]["SelectionBehaviorDown"] = Enum.SelectionBehavior.Stop;
-G2L["49"]["Size"] = UDim2.new(0, 183, 0, 79);
-G2L["49"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["49"]["Position"] = UDim2.new(0.03584, 0, 0.05567, 0);
-G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["49"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["49"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
 G2L["49"]["BackgroundTransparency"] = 1;
+G2L["49"]["Size"] = UDim2.new(0, 184, 0, 63);
+G2L["49"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["49"]["Text"] = [[Server List]];
+G2L["49"]["Name"] = [[name]];
+G2L["49"]["Position"] = UDim2.new(0, 0, -0.28636, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.main
-G2L["4a"] = Instance.new("LocalScript", G2L["49"]);
-G2L["4a"]["Name"] = [[main]];
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1
+G2L["4a"] = Instance.new("ScrollingFrame", G2L["46"]);
+G2L["4a"]["Active"] = true;
+G2L["4a"]["BorderSizePixel"] = 0;
+G2L["4a"]["Name"] = [[options1]];
+G2L["4a"]["BackgroundColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4a"]["SelectionBehaviorDown"] = Enum.SelectionBehavior.Stop;
+G2L["4a"]["Size"] = UDim2.new(0, 183, 0, 79);
+G2L["4a"]["ScrollBarImageColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4a"]["Position"] = UDim2.new(0.03584, 0, 0.05567, 0);
+G2L["4a"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4a"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.Value
-G2L["4b"] = Instance.new("BoolValue", G2L["49"]);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.main
+G2L["4b"] = Instance.new("LocalScript", G2L["4a"]);
+G2L["4b"]["Name"] = [[main]];
+
+
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.Value
+G2L["4c"] = Instance.new("BoolValue", G2L["4a"]);
 
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.Client
-G2L["4c"] = Instance.new("TextButton", G2L["49"]);
-G2L["4c"]["TextWrapped"] = true;
-G2L["4c"]["TextStrokeTransparency"] = 0;
-G2L["4c"]["BorderSizePixel"] = 0;
-G2L["4c"]["TextSize"] = 17;
-G2L["4c"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4c"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["4c"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4c"]["ZIndex"] = 2;
-G2L["4c"]["Size"] = UDim2.new(0, 154, 0, 23);
-G2L["4c"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4c"]["Text"] = [[Client]];
-G2L["4c"]["Name"] = [[Client]];
-G2L["4c"]["Position"] = UDim2.new(0.08323, 0, 0.00903, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.Client
+G2L["4d"] = Instance.new("TextButton", G2L["4a"]);
+G2L["4d"]["TextWrapped"] = true;
+G2L["4d"]["TextStrokeTransparency"] = 0;
+G2L["4d"]["BorderSizePixel"] = 0;
+G2L["4d"]["TextSize"] = 17;
+G2L["4d"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4d"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["4d"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4d"]["ZIndex"] = 2;
+G2L["4d"]["Size"] = UDim2.new(0, 154, 0, 23);
+G2L["4d"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4d"]["Text"] = [[Client]];
+G2L["4d"]["Name"] = [[Client]];
+G2L["4d"]["Position"] = UDim2.new(0.08323, 0, 0.00903, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.Client.client
-G2L["4d"] = Instance.new("LocalScript", G2L["4c"]);
-G2L["4d"]["Name"] = [[client]];
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.Client.client
+G2L["4e"] = Instance.new("LocalScript", G2L["4d"]);
+G2L["4e"]["Name"] = [[client]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.ServerSide
-G2L["4e"] = Instance.new("TextButton", G2L["49"]);
-G2L["4e"]["TextWrapped"] = true;
-G2L["4e"]["TextStrokeTransparency"] = 0;
-G2L["4e"]["BorderSizePixel"] = 0;
-G2L["4e"]["TextSize"] = 17;
-G2L["4e"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["4e"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["4e"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["4e"]["ZIndex"] = 2;
-G2L["4e"]["Size"] = UDim2.new(0, 154, 0, 23);
-G2L["4e"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["4e"]["Text"] = [[ServerSide]];
-G2L["4e"]["Name"] = [[ServerSide]];
-G2L["4e"]["Position"] = UDim2.new(0.08323, 0, 0.04348, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.ServerSide
+G2L["4f"] = Instance.new("TextButton", G2L["4a"]);
+G2L["4f"]["TextWrapped"] = true;
+G2L["4f"]["TextStrokeTransparency"] = 0;
+G2L["4f"]["BorderSizePixel"] = 0;
+G2L["4f"]["TextSize"] = 17;
+G2L["4f"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["4f"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["4f"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["4f"]["ZIndex"] = 2;
+G2L["4f"]["Size"] = UDim2.new(0, 154, 0, 23);
+G2L["4f"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["4f"]["Text"] = [[ServerSide]];
+G2L["4f"]["Name"] = [[ServerSide]];
+G2L["4f"]["Position"] = UDim2.new(0.08323, 0, 0.04348, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.ServerSide.serverside
-G2L["4f"] = Instance.new("LocalScript", G2L["4e"]);
-G2L["4f"]["Enabled"] = false;
-G2L["4f"]["Name"] = [[serverside]];
-G2L["4f"]["Disabled"] = true;
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.ServerSide.serverside
+G2L["50"] = Instance.new("LocalScript", G2L["4f"]);
+G2L["50"]["Enabled"] = false;
+G2L["50"]["Name"] = [[serverside]];
+G2L["50"]["Disabled"] = true;
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.ServerSide.deprecated
-G2L["50"] = Instance.new("LocalScript", G2L["4e"]);
-G2L["50"]["Name"] = [[deprecated]];
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.ServerSide.deprecated
+G2L["51"] = Instance.new("LocalScript", G2L["4f"]);
+G2L["51"]["Name"] = [[deprecated]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.App
-G2L["51"] = Instance.new("TextButton", G2L["45"]);
-G2L["51"]["TextWrapped"] = true;
-G2L["51"]["TextStrokeTransparency"] = 0;
-G2L["51"]["BorderSizePixel"] = 0;
-G2L["51"]["TextSize"] = 17;
-G2L["51"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
-G2L["51"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
-G2L["51"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
-G2L["51"]["ZIndex"] = 2;
-G2L["51"]["Size"] = UDim2.new(0, 154, 0, 23);
-G2L["51"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["51"]["Text"] = [[Discord]];
-G2L["51"]["Name"] = [[App]];
-G2L["51"]["Position"] = UDim2.new(0.10836, 0, 0.89448, 0);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.App
+G2L["52"] = Instance.new("TextButton", G2L["46"]);
+G2L["52"]["TextWrapped"] = true;
+G2L["52"]["TextStrokeTransparency"] = 0;
+G2L["52"]["BorderSizePixel"] = 0;
+G2L["52"]["TextSize"] = 17;
+G2L["52"]["TextColor3"] = Color3.fromRGB(255, 255, 255);
+G2L["52"]["BackgroundColor3"] = Color3.fromRGB(59, 59, 59);
+G2L["52"]["FontFace"] = Font.new([[rbxasset://fonts/families/Arial.json]], Enum.FontWeight.Regular, Enum.FontStyle.Normal);
+G2L["52"]["ZIndex"] = 2;
+G2L["52"]["Size"] = UDim2.new(0, 154, 0, 23);
+G2L["52"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["52"]["Text"] = [[Discord]];
+G2L["52"]["Name"] = [[App]];
+G2L["52"]["Position"] = UDim2.new(0.10836, 0, 0.89448, 0);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.App.copy
-G2L["52"] = Instance.new("LocalScript", G2L["51"]);
-G2L["52"]["Name"] = [[copy]];
+-- StarterPack.VynxClient.Vynx Universal Client.Side.App.copy
+G2L["53"] = Instance.new("LocalScript", G2L["52"]);
+G2L["53"]["Name"] = [[copy]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.Side.Seperator
-G2L["53"] = Instance.new("Frame", G2L["45"]);
-G2L["53"]["ZIndex"] = 2;
-G2L["53"]["BorderSizePixel"] = 0;
-G2L["53"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
-G2L["53"]["Size"] = UDim2.new(0, 49, 0, 4);
-G2L["53"]["Position"] = UDim2.new(0.03279, 0, 0.26543, 0);
-G2L["53"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["53"]["Name"] = [[Seperator]];
-
-
--- StarterGui.VynxClient.Vynx Universal Client.Side.Seperator
-G2L["54"] = Instance.new("Frame", G2L["45"]);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.Seperator
+G2L["54"] = Instance.new("Frame", G2L["46"]);
 G2L["54"]["ZIndex"] = 2;
 G2L["54"]["BorderSizePixel"] = 0;
 G2L["54"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
 G2L["54"]["Size"] = UDim2.new(0, 49, 0, 4);
-G2L["54"]["Position"] = UDim2.new(0.71118, 0, 0.26543, 0);
+G2L["54"]["Position"] = UDim2.new(0.03279, 0, 0.26543, 0);
 G2L["54"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
 G2L["54"]["Name"] = [[Seperator]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.InputShield
-G2L["55"] = Instance.new("Frame", G2L["2"]);
-G2L["55"]["Visible"] = false;
-G2L["55"]["Active"] = true;
-G2L["55"]["ZIndex"] = 24;
+-- StarterPack.VynxClient.Vynx Universal Client.Side.Seperator
+G2L["55"] = Instance.new("Frame", G2L["46"]);
+G2L["55"]["ZIndex"] = 2;
 G2L["55"]["BorderSizePixel"] = 0;
-G2L["55"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
-G2L["55"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["55"]["BackgroundColor3"] = Color3.fromRGB(129, 70, 255);
+G2L["55"]["Size"] = UDim2.new(0, 49, 0, 4);
+G2L["55"]["Position"] = UDim2.new(0.71118, 0, 0.26543, 0);
 G2L["55"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
-G2L["55"]["Name"] = [[InputShield]];
-G2L["55"]["BackgroundTransparency"] = 1;
+G2L["55"]["Name"] = [[Seperator]];
 
 
--- StarterGui.VynxClient.Vynx Universal Client.UISizeConstraint
-G2L["56"] = Instance.new("UISizeConstraint", G2L["2"]);
-G2L["56"]["MaxSize"] = Vector2.new(500, 500);
+-- StarterPack.VynxClient.Vynx Universal Client.InputShield
+G2L["56"] = Instance.new("Frame", G2L["3"]);
+G2L["56"]["Visible"] = false;
+G2L["56"]["Active"] = true;
+G2L["56"]["ZIndex"] = 24;
+G2L["56"]["BorderSizePixel"] = 0;
+G2L["56"]["BackgroundColor3"] = Color3.fromRGB(41, 41, 41);
+G2L["56"]["Size"] = UDim2.new(1, 0, 1, 0);
+G2L["56"]["BorderColor3"] = Color3.fromRGB(0, 0, 0);
+G2L["56"]["Name"] = [[InputShield]];
+G2L["56"]["BackgroundTransparency"] = 1;
 
 
--- StarterGui.VynxClient.Initialization Script
-G2L["57"] = Instance.new("LocalScript", G2L["1"]);
-G2L["57"]["Name"] = [[Initialization Script]];
+-- StarterPack.VynxClient.Vynx Universal Client.UISizeConstraint
+G2L["57"] = Instance.new("UISizeConstraint", G2L["3"]);
+G2L["57"]["MaxSize"] = Vector2.new(500, 500);
 
 
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Close.close
-local function C_8()
-local script = G2L["8"];
+-- StarterPack.VynxClient.Initialization Script
+local function C_2()
+local script = G2L["2"];
+	local Players = game:GetService("Players")
+	local StarterGui = game:GetService("StarterGui")
+	
+	local player = Players.LocalPlayer
+	local root = script.Parent
+	
+	local loading = true
+	
+	local function notify(title, text)
+		pcall(function()
+			StarterGui:SetCore("SendNotification", {
+				Title = title,
+				Text = text,
+				Button1 = "Okay",
+				Duration = 5
+			})
+		end)
+	end
+	
+	local function kick()
+		if loading then
+			player:Kick("Please wait for the client to fully load and initialize before you go on a joyride.")
+		end
+	end
+	
+	notify(
+		"Vynx Universal Client",
+		"Loading Client... (DO NOT USE CLIENT BEFORE LOADING IS COMPLETE)"
+	)
+	
+	------------------------------------------------
+	-- HOOK INTERACTIONS (ONLY WHILE LOADING)
+	------------------------------------------------
+	local function hook(inst)
+		if not loading then return end
+	
+		pcall(function()
+	
+			if inst:IsA("Tool") then
+				inst.Activated:Connect(kick)
+				inst.Equipped:Connect(kick)
+			end
+	
+			if inst:IsA("ClickDetector") then
+				inst.MouseClick:Connect(kick)
+			end
+	
+			if inst:IsA("ProximityPrompt") then
+				inst.Triggered:Connect(kick)
+			end
+	
+			if inst:IsA("GuiButton") then
+				inst.MouseButton1Click:Connect(kick)
+			end
+	
+			if inst:IsA("RemoteEvent") then
+				inst.OnClientEvent:Connect(kick)
+			end
+	
+		end)
+	end
+	
+	for _, obj in ipairs(root:GetDescendants()) do
+		hook(obj)
+	end
+	
+	root.DescendantAdded:Connect(hook)
+	
+	------------------------------------------------
+	-- END LOADING PHASE
+	------------------------------------------------
+	task.wait(6)
+	
+	loading = false -- 🔥 THIS STOPS ALL KICK LOGIC
+	
+	notify(
+		"Vynx Universal Client",
+		"Client Loaded Successfully, You may now use the client without worry"
+	)
+end;
+task.spawn(C_2);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Close.close
+local function C_9()
+local script = G2L["9"];
 	local textLabel = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -1141,10 +1225,10 @@ local script = G2L["8"];
 		end
 	end)
 end;
-task.spawn(C_8);
--- StarterGui.VynxClient.Vynx Universal Client.upperbar.Minimize.min
-local function C_a()
-local script = G2L["a"];
+task.spawn(C_9);
+-- StarterPack.VynxClient.Vynx Universal Client.upperbar.Minimize.min
+local function C_b()
+local script = G2L["b"];
 	local TweenService = game:GetService("TweenService")
 	
 	local button = script.Parent
@@ -1210,10 +1294,10 @@ local script = G2L["a"];
 		end
 	end)
 end;
-task.spawn(C_a);
--- StarterGui.VynxClient.Vynx Universal Client.options2.esp.esp
-local function C_f()
-local script = G2L["f"];
+task.spawn(C_b);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.esp.esp
+local function C_10()
+local script = G2L["10"];
 	local button = script.Parent
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
@@ -1388,10 +1472,10 @@ local script = G2L["f"];
 		end
 	end)
 end;
-task.spawn(C_f);
--- StarterGui.VynxClient.Vynx Universal Client.options2.tracers.tracers
-local function C_11()
-local script = G2L["11"];
+task.spawn(C_10);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.tracers.tracers
+local function C_12()
+local script = G2L["12"];
 	local Players = game:GetService("Players")
 	
 	local button = script.Parent
@@ -1526,10 +1610,10 @@ local script = G2L["11"];
 		end
 	end)
 end;
-task.spawn(C_11);
--- StarterGui.VynxClient.Vynx Universal Client.options2.fly.fly
-local function C_13()
-local script = G2L["13"];
+task.spawn(C_12);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fly.fly
+local function C_14()
+local script = G2L["14"];
 	local Players = game:GetService("Players")
 	local UIS = game:GetService("UserInputService")
 	local RunService = game:GetService("RunService")
@@ -1608,10 +1692,10 @@ local script = G2L["13"];
 		end
 	end)
 end;
-task.spawn(C_13);
--- StarterGui.VynxClient.Vynx Universal Client.options2.walk speed.walkspeed
-local function C_15()
-local script = G2L["15"];
+task.spawn(C_14);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.walk speed.walkspeed
+local function C_16()
+local script = G2L["16"];
 	local button = script.Parent
 	local textBox = button:WaitForChild("TextBox")
 	
@@ -1663,10 +1747,10 @@ local script = G2L["15"];
 		end
 	end)
 end;
-task.spawn(C_15);
--- StarterGui.VynxClient.Vynx Universal Client.options2.jump power.jumppower
-local function C_18()
-local script = G2L["18"];
+task.spawn(C_16);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.jump power.jumppower
+local function C_19()
+local script = G2L["19"];
 	local button = script.Parent
 	local textBox = button:WaitForChild("TextBox")
 	
@@ -1718,10 +1802,10 @@ local script = G2L["18"];
 		end
 	end)
 end;
-task.spawn(C_18);
--- StarterGui.VynxClient.Vynx Universal Client.options2.teleport.teleport
-local function C_1b()
-local script = G2L["1b"];
+task.spawn(C_19);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.teleport.teleport
+local function C_1c()
+local script = G2L["1c"];
 	local button = script.Parent
 	local textBox = button:WaitForChild("TextBox")
 	
@@ -1793,10 +1877,10 @@ local script = G2L["1b"];
 		teleportToPlayer(targetPlayer)
 	end)
 end;
-task.spawn(C_1b);
--- StarterGui.VynxClient.Vynx Universal Client.options2.fling.fling
-local function C_1e()
-local script = G2L["1e"];
+task.spawn(C_1c);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.fling.fling
+local function C_1f()
+local script = G2L["1f"];
 	local R = game:GetService("RunService")
 	local lp = game:GetService("Players").LocalPlayer
 	local Players = game:GetService("Players")
@@ -1922,10 +2006,10 @@ local script = G2L["1e"];
 		end
 	end)
 end;
-task.spawn(C_1e);
--- StarterGui.VynxClient.Vynx Universal Client.options2.void.void
-local function C_21()
-local script = G2L["21"];
+task.spawn(C_1f);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.void.void
+local function C_22()
+local script = G2L["22"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -1937,10 +2021,10 @@ local script = G2L["21"];
 		})
 	end)
 end;
-task.spawn(C_21);
--- StarterGui.VynxClient.Vynx Universal Client.options2.noclip.noclip
-local function C_24()
-local script = G2L["24"];
+task.spawn(C_22);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.noclip.noclip
+local function C_25()
+local script = G2L["25"];
 	local Players = game:GetService("Players")
 	local RunService = game:GetService("RunService")
 	local UIS = game:GetService("UserInputService")
@@ -2006,10 +2090,10 @@ local script = G2L["24"];
 		end
 	end)
 end;
-task.spawn(C_24);
--- StarterGui.VynxClient.Vynx Universal Client.options2.joinplayer.joinplayer
-local function C_27()
-local script = G2L["27"];
+task.spawn(C_25);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.joinplayer.joinplayer
+local function C_28()
+local script = G2L["28"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2021,10 +2105,10 @@ local script = G2L["27"];
 		})
 	end)
 end;
-task.spawn(C_27);
--- StarterGui.VynxClient.Vynx Universal Client.options2.godmode.godmode
-local function C_2b()
-local script = G2L["2b"];
+task.spawn(C_28);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.godmode.godmode
+local function C_2c()
+local script = G2L["2c"];
 	local button = script.Parent
 	local player = game.Players.LocalPlayer
 	local godModeEnabled = false
@@ -2050,10 +2134,10 @@ local script = G2L["2b"];
 	end)
 	
 end;
-task.spawn(C_2b);
--- StarterGui.VynxClient.Vynx Universal Client.options2.xray.xray
-local function C_2d()
-local script = G2L["2d"];
+task.spawn(C_2c);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.xray.xray
+local function C_2e()
+local script = G2L["2e"];
 	local button = script.Parent
 	
 	local Players = game:GetService("Players")
@@ -2163,10 +2247,10 @@ local script = G2L["2d"];
 	------------------------------------------------
 	updateText()
 end;
-task.spawn(C_2d);
--- StarterGui.VynxClient.Vynx Universal Client.options2.bring.bring
-local function C_2f()
-local script = G2L["2f"];
+task.spawn(C_2e);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.bring.bring
+local function C_30()
+local script = G2L["30"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2178,10 +2262,10 @@ local script = G2L["2f"];
 		})
 	end)
 end;
-task.spawn(C_2f);
--- StarterGui.VynxClient.Vynx Universal Client.options2.goto pos.goto
-local function C_32()
-local script = G2L["32"];
+task.spawn(C_30);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.goto pos.goto
+local function C_33()
+local script = G2L["33"];
 	local button = script.Parent
 	local textBox = button:WaitForChild("TextBox")
 	
@@ -2249,10 +2333,10 @@ local script = G2L["32"];
 		teleport(pos)
 	end)
 end;
-task.spawn(C_32);
--- StarterGui.VynxClient.Vynx Universal Client.options2.spectate.spectate
-local function C_37()
-local script = G2L["37"];
+task.spawn(C_33);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.spectate.spectate
+local function C_38()
+local script = G2L["38"];
 	local R = game:GetService("RunService")
 	local lp = game:GetService("Players").LocalPlayer
 	local Players = game:GetService("Players")
@@ -2385,10 +2469,10 @@ local script = G2L["37"];
 		end
 	end)
 end;
-task.spawn(C_37);
--- StarterGui.VynxClient.Vynx Universal Client.options2.rejoin.rejoin
-local function C_3a()
-local script = G2L["3a"];
+task.spawn(C_38);
+-- StarterPack.VynxClient.Vynx Universal Client.options2.rejoin.rejoin
+local function C_3b()
+local script = G2L["3b"];
 	local TeleportService = game:GetService("TeleportService")
 	local Players = game:GetService("Players")
 	
@@ -2404,10 +2488,10 @@ local script = G2L["3a"];
 	
 	button.MouseButton1Click:Connect(rejoinSameServer)
 end;
-task.spawn(C_3a);
--- StarterGui.VynxClient.Vynx Universal Client.Side.serverlist.serverlist
-local function C_47()
-local script = G2L["47"];
+task.spawn(C_3b);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.serverlist.serverlist
+local function C_48()
+local script = G2L["48"];
 	local Players = game:GetService("Players")
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2469,10 +2553,10 @@ local script = G2L["47"];
 	------------------------------------------------
 	updateList()
 end;
-task.spawn(C_47);
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.main
-local function C_4a()
-local script = G2L["4a"];
+task.spawn(C_48);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.main
+local function C_4b()
+local script = G2L["4b"];
 	local options1 = script.Parent
 	local mainFrame = options1.Parent
 	
@@ -2511,10 +2595,10 @@ local script = G2L["4a"];
 		apply()
 	end)
 end;
-task.spawn(C_4a);
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.Client.client
-local function C_4d()
-local script = G2L["4d"];
+task.spawn(C_4b);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.Client.client
+local function C_4e()
+local script = G2L["4e"];
 	local button = script.Parent
 	local state = button.Parent:WaitForChild("Value")
 	
@@ -2522,10 +2606,10 @@ local script = G2L["4d"];
 		state.Value = false
 	end)
 end;
-task.spawn(C_4d);
--- StarterGui.VynxClient.Vynx Universal Client.Side.options1.ServerSide.deprecated
-local function C_50()
-local script = G2L["50"];
+task.spawn(C_4e);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.options1.ServerSide.deprecated
+local function C_51()
+local script = G2L["51"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2537,10 +2621,10 @@ local script = G2L["50"];
 		})
 	end)
 end;
-task.spawn(C_50);
--- StarterGui.VynxClient.Vynx Universal Client.Side.App.copy
-local function C_52()
-local script = G2L["52"];
+task.spawn(C_51);
+-- StarterPack.VynxClient.Vynx Universal Client.Side.App.copy
+local function C_53()
+local script = G2L["53"];
 	local button = script.Parent
 	local StarterGui = game:GetService("StarterGui")
 	
@@ -2579,102 +2663,6 @@ local script = G2L["52"];
 		notify("Discord", "Press Ctrl + C to copy")
 	end)
 end;
-task.spawn(C_52);
--- StarterGui.VynxClient.Initialization Script
-local function C_57()
-local script = G2L["57"];
-	local Players = game:GetService("Players")
-	local StarterGui = game:GetService("StarterGui")
-	
-	local player = Players.LocalPlayer
-	local root = script.Parent
-	
-	local function notify(title, text)
-		pcall(function()
-			StarterGui:SetCore("SendNotification", {
-				Title = title,
-				Text = text,
-				Button1 = "Okay",
-				Duration = 5
-			})
-		end)
-	end
-	
-	local function kick()
-		player:Kick("Please wait for the client to fully load and initialize before you go on a joyride.")
-	end
-	
-	notify(
-		"Vynx Universal Client",
-		"Loading Client... (DO NOT USE CLIENT BEFORE LOADING IS COMPLETE)"
-	)
-	
-	------------------------------------------------
-	-- HOOK INTERACTIONS
-	------------------------------------------------
-	local function hook(inst)
-		pcall(function()
-	
-			-- Tools (click / use)
-			if inst:IsA("Tool") then
-				inst.Activated:Connect(kick)
-				inst.Equipped:Connect(kick)
-			end
-	
-			-- Clicks
-			if inst:IsA("ClickDetector") then
-				inst.MouseClick:Connect(kick)
-			end
-	
-			-- Proximity prompts
-			if inst:IsA("ProximityPrompt") then
-				inst.Triggered:Connect(kick)
-			end
-	
-			-- GUI buttons
-			if inst:IsA("GuiButton") then
-				inst.MouseButton1Click:Connect(kick)
-			end
-	
-			-- Touch interaction
-			if inst:IsA("BasePart") then
-				inst.Touched:Connect(function(hit)
-					local char = player.Character
-					if char and hit and hit:IsDescendantOf(char) then
-						kick()
-					end
-				end)
-			end
-	
-			-- RemoteEvents (client receives anything under hierarchy)
-			if inst:IsA("RemoteEvent") then
-				inst.OnClientEvent:Connect(function()
-					kick()
-				end)
-			end
-	
-		end)
-	end
-	
-	------------------------------------------------
-	-- INITIAL HOOK
-	------------------------------------------------
-	for _, obj in ipairs(root:GetDescendants()) do
-		hook(obj)
-	end
-	
-	root.DescendantAdded:Connect(hook)
-	
-	------------------------------------------------
-	-- FINISH LOADING
-	------------------------------------------------
-	task.wait(6)
-	
-	notify(
-		"Vynx Universal Client",
-		"Client Loaded Successfully, You may now use the client without worry"
-	)
-end;
-task.spawn(C_57);
+task.spawn(C_53);
 
 return G2L["1"], require;
